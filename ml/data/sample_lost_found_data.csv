@@ -1,0 +1,6 @@
+id,item_type,title,description,color,location,lost_or_found
+1,id_card,Lost IIT Patna ID card,I lost my institute ID card near library,blue,Library,lost
+2,phone,Found black phone,Found a black phone near lecture hall,black,Lecture Hall,found
+3,wallet,Lost brown wallet,Lost my wallet near cafeteria,brown,Cafeteria,lost
+4,charger,Found laptop charger,Found a laptop charger in classroom,black,Classroom,found
+5,bottle,Lost water bottle,Lost a steel water bottle near gym,silver,Gym,lost

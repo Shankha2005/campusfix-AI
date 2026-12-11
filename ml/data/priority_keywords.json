@@ -1,0 +1,38 @@
+{
+  "critical": [
+    "electric spark",
+    "exposed wire",
+    "fire risk",
+    "broken lock in girls hostel",
+    "water flooding",
+    "security threat",
+    "dangerous gym equipment",
+    "main gate issue",
+    "serious safety issue"
+  ],
+  "high": [
+    "no water in full block",
+    "no electricity in multiple rooms",
+    "major leakage",
+    "bus breakdown",
+    "repeated mess hygiene issue",
+    "unsafe dark area",
+    "broken main door"
+  ],
+  "medium": [
+    "fan not working",
+    "water cooler not working",
+    "broken chair",
+    "broken table",
+    "dirty washroom",
+    "gym equipment not working",
+    "internet down in one area"
+  ],
+  "low": [
+    "minor cleaning request",
+    "paint issue",
+    "slow internet",
+    "general suggestion",
+    "small repair"
+  ]
+}

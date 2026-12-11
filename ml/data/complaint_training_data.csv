@@ -1,0 +1,48 @@
+text,category
+fan not working in hostel room,Electricity
+light is not working in corridor,Electricity
+socket is broken and switch has spark,Electricity
+exposed wire near room door,Electricity
+no water in bathroom since morning,Water
+water cooler is not working,Water
+drinking water issue in hostel,Water
+major leakage in washroom,Water
+broken chair in my room,Furniture
+bed is damaged and unstable,Furniture
+study table is broken,Furniture
+cupboard door is not closing,Furniture
+room cleaning has not been done,Cleaning
+corridor is dirty and garbage is not collected,Cleaning
+washroom cleaning required urgently,Cleaning
+washing machine is not working,Laundry
+laundry service lost my clothes,Laundry
+dirty washroom and flush not working,Washroom
+bathroom tap is broken,Washroom
+mess food quality is poor,Mess / Food
+mess hygiene issue in dinner,Mess / Food
+mess menu and timing issue,Mess / Food
+wifi not working in hostel,Internet / Network
+internet speed is very slow,Internet / Network
+lan connection down in room,Internet / Network
+bus did not arrive on time,Bus / Transport
+campus bus breakdown near gate,Bus / Transport
+bus route issue and overcrowding,Bus / Transport
+lost my wallet near library,Lost and Found
+found a phone in classroom,Lost and Found
+lost id card near sports ground,Lost and Found
+gym treadmill is not working,Gym / Sports Facility
+sports equipment is damaged,Gym / Sports Facility
+gymkhana equipment issue,Gym / Sports Facility
+badminton court light is not working,Ground / Court Facility
+football ground is damaged,Ground / Court Facility
+basketball court booking issue,Ground / Court Facility
+broken lock in girls hostel,Security / Safety
+unsafe dark area near hostel,Security / Safety
+suspicious activity near campus gate,Security / Safety
+too much noise in hostel at night,Noise Complaint
+loud speaker disturbance near block,Noise Complaint
+need hostel pass for leaving campus,Room Permission / Hostel Pass
+room change request to warden,Official Hostel Request
+formal permission request for hostel,Official Hostel Request
+general campus facility issue,General Campus Issue
+small repair request in campus,Other

@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Tests
+backend/tests/
+ml/tests/
+**/tests/
+backend/pytest.ini
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Flask
+instance/
+.webassets-cache
+
+# Environment
+.env
+.env.local
+.env.development
+.env.production
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+
+# Uploads
+backend/uploads/*
+!backend/uploads/complaint_images/
+!backend/uploads/resolved_images/
+!backend/uploads/lost_found_images/
+!backend/uploads/complaint_images/.gitkeep
+!backend/uploads/resolved_images/.gitkeep
+!backend/uploads/lost_found_images/.gitkeep
+
+# Node
+node_modules/
+dist/
+build/
+coverage/
+
+# Vite
+frontend/dist/
+frontend/node_modules/
+
+# ML models
+ml/models/*
+!ml/models/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log
+
+# Audit / temp files
+AUDIT_LOG.md
+day5_bundle.txt
